@@ -23,7 +23,9 @@ nav_order: 2
 
 ---
 
-## BQInsights Workspace
+# Set Up
+
+## BQInsights User Interface
 
 ![Screenshot](../assets/images/screenshot_bqinsights_overall.png)
 
@@ -147,3 +149,44 @@ In terms of AI model selection, have a look at spec of your computer, select a A
 | Google Ironwood | 625 |
 
 > Note: Performance numbers based on Gemma 4 E4B, Q4_K_M, decode speed rough estimation, prefill not considered.
+
+---
+
+# Get Insights
+
+Based on raw quality metrics, the app uses KNN clustering to identify outliers and provide deeper insights with an AI LLM.
+
+## Clustering
+
+When the clustering analysis finishes, each image appears as a dot on the map. Images with similar values for quality attributes sit closer together.
+
+![Screenshot](../assets/images/screenshot_bqinsights_clusters.png)
+
+- **Coloured circles** show clusters: groups of images with similar quality characteristics.
+- **Grey dots** are outliers: images that don't fit any group.
+
+Use the numbered controls to explore:
+
+1. Under **Cluster Sensitivity**, choose *Balanced*, or make it stricter or looser, then click **Apply** to regroup. You don't need to re-run the analysis.
+2. Use **Color by** to recolour the dots by a different attribute.
+3. In the cluster list, check the size and share of each cluster.
+4. Click **AI Label Clusters** to give each cluster a descriptive name.
+5. Click **AI Summary** for a plain-language report on the dataset.
+
+To inspect an individual image, select its dot on the map.
+
+## Analysis
+
+1. Click **AI Label Clusters**, the LLM will give each cluster a descriptive name.
+
+![Screenshot](../assets/images/screenshot_bqinsights_label_clusters.gif)
+
+2. Expand the cluster card to see the group’s statistical details.
+
+![Screenshot](../assets/images/screenshot_bqinsights_clusters_description.png)
+
+3. Click **AI Summary** to generate a quality assessment report with in-depth insights.
+
+![Screenshot](../assets/images/screenshot_bqinsights_report.png)
+
+4. You can export the analysis as an Data Quality Insights report in PDF format.
