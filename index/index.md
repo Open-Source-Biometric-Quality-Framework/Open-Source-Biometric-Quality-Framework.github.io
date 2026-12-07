@@ -145,6 +145,29 @@ config:
 
 Coming soon 🚀
 
+- [x] Face image analysis module
+- [x] Fingerprint image analysis module
+- [x] Iris image analysis module
+- [x] Speech audio file analysis module
+- [x] Result EDA reporting feature
+- [x] Image formating feature as preprocess
+- [x] Image resizing feature as preprocess
+- [x] [OFIQ](https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Freie-Software/OFIQ/OFIQ_node.html) processing engine for face modality
+- [x] ARM CPU support
+- [ ] Ray cluster based distributed processing for CLI and API
+- [ ] Duplicates removal feature for output
+- [ ] Identity removal feature as preprocess
+- [ ] Document image quality check for face modality
+- [ ] Contact lens detection feature for face modality
+- [ ] Face liveness detection feature for face modality
+- [ ] NFIQ1 as alternative fingerprint processing engine
+- [ ] Morphing detection
+- [ ] Spoofing detection
+- [ ] Iris PAD detection
+- [ ] GPU acceleration
+
+[More](https://docs.openbq.io/roadmap)
+
 ---
 
 {: .highlight }

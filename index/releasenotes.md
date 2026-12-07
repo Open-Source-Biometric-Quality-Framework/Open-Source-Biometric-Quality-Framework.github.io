@@ -1,6 +1,6 @@
 ---
 layout: default
-title: RELEASE NOTES
+title: Release Notes
 nav_order: 7
 permalink: /releasenotes/
 ---

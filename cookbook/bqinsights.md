@@ -179,14 +179,14 @@ To inspect an individual image, select its dot on the map.
 
 1. Click **AI Label Clusters**, the LLM will give each cluster a descriptive name.
 
-![Screenshot](../assets/images/screenshot_bqinsights_label_clusters.gif)
+  ![Screenshot](../assets/images/screenshot_bqinsights_label_clusters.gif)
 
 2. Expand the cluster card to see the group’s statistical details.
 
-![Screenshot](../assets/images/screenshot_bqinsights_clusters_description.png)
+  ![Screenshot](../assets/images/screenshot_bqinsights_clusters_description.png)
 
 3. Click **AI Summary** to generate a quality assessment report with in-depth insights.
 
-![Screenshot](../assets/images/screenshot_bqinsights_report.png)
+  ![Screenshot](../assets/images/screenshot_bqinsights_report.png)
 
 4. You can export the analysis as an Data Quality Insights report in PDF format.

@@ -20,5 +20,8 @@ For users preferring a scriptable interface, our Command Line Interface (CLI) to
 
 ## [BQInsights](https://docs.openbq.io/cookbook/bqinsights.html)
 
-BQInsights desktop app provides a user-friendly graphical interface for the CLI. It also empowers you with AI-powered analysis.
+BQInsights desktop app provides a user-friendly graphical interface for the CLI.
 
+* Access to CLI via desktop GUI
+* Visualise data points to identify outliers
+* Empowers your data exploration endeavour with AI-powered analysis.
