@@ -29,6 +29,33 @@ permalink: /releasenotes/
 
 - Initial public release
 
+---
+
+## [BQConnect CLI](https://github.com/Open-Source-Biometric-Quality-Framework/bqConnect-CLI/releases)
+
+[![Release](https://github.com/Open-Source-Biometric-Quality-Framework/bqConnect-CLI/actions/workflows/release.yml/badge.svg)](https://github.com/Open-Source-Biometric-Quality-Framework/bqConnect-CLI/actions/workflows/release.yml)
+
+<a name="v0.2.0"></a>
+
+### v0.2.0 (2026-10-08) 🆕
+
+#### 🚀 Features
+{: .no_toc }
+
+- Expose engine info to version flag
+
+<a name="v0.1.0"></a>
+
+### v0.1.0 (2026-02-06)
+{: .no_toc }
+
+#### 🚀 Features
+{: .no_toc }
+
+- Initial public release
+
+---
+
 ## [BQCore Service](https://github.com/Open-Source-Biometric-Quality-Framework/bqCore-Service/releases)
 
 [![Release](https://github.com/Open-Source-Biometric-Quality-Framework/bqCore-Service/actions/workflows/release.yml/badge.svg)](https://github.com/Open-Source-Biometric-Quality-Framework/bqCore-Service/actions/workflows/release.yml)
